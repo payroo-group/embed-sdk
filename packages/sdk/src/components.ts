@@ -19,6 +19,15 @@ export enum Components {
   TIMESHEET_LIST = "list_timesheets",
   TIMESHEET_REQUESTS = "list_timesheet_requests",
   VIEW_TIMESHEET = "view_timesheet",
+  CREATE_TIMESHEET = "create_timesheet",
+  SUPER_BATCHES = "list_super_batches",
+  VIEW_SUPER_BATCH = "view_super_batch",
+  LEAVE_REQUESTS = "list_leave_requests",
+  VIEW_LEAVE_REQUEST = "view_leave_request",
+  CREATE_LEAVE_REQUEST = "create_leave_request",
+  EXPENSE_CLAIMS = "list_expense_claims",
+  VIEW_EXPENSE_CLAIM = "view_expense_claim",
+  CREATE_EXPENSE_CLAIM = "create_expense_claim",
 }
 
 export type ListPayrunsOptions = {

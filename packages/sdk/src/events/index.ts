@@ -6,12 +6,14 @@ import {
   EmployeeTerminatedEventData,
   EmployeeUpdatedEventData,
 } from "./employee";
+import { ExpenseClaimApprovedEventData, ExpenseClaimCreatedEventData } from "./expense";
 import {
   ComponentClosedEventData,
   ComponentReadyEventData,
   ComponentResizeEventData,
   SessionExpiredEventData,
 } from "./general";
+import { LeaveRequestApprovedEventData, LeaveRequestCreatedEventData } from "./leave";
 import {
   PayrunCreatedEventData,
   PayrunFiledEventData,
@@ -20,6 +22,8 @@ import {
   PayrunUpdatedEventData,
 } from "./payrun";
 import { ReportGeneratedEventData } from "./report";
+import { SuperBatchCreatedEventData } from "./super";
+import { TimesheetCreatedEventData } from "./timesheet";
 
 export type EventSchemaMap = {
   [Events.COMPONENT_READY]: ComponentReadyEventData;
@@ -38,6 +42,16 @@ export type EventSchemaMap = {
   [Events.EMPLOYEE_DELETED]: EmployeeDeletedEventData;
   [Events.EMPLOYEE_TERMINATED]: EmployeeTerminatedEventData;
   [Events.EMPLOYEE_OPENED]: EmployeeOpenedEventData;
+
+  [Events.TIMESHEET_CREATED]: TimesheetCreatedEventData;
+
+  [Events.SUPERBATCH_CREATED]: SuperBatchCreatedEventData;
+
+  [Events.LEAVE_REQUEST_SUBMITTED]: LeaveRequestCreatedEventData;
+  [Events.LEAVE_REQUEST_APPROVED]: LeaveRequestApprovedEventData;
+
+  [Events.EXPENSE_CLAIM_SUBMITTED]: ExpenseClaimCreatedEventData;
+  [Events.EXPENSE_CLAIM_APPROVED]: ExpenseClaimApprovedEventData;
 
   [Events.REPORT_GENERATED]: ReportGeneratedEventData;
 };
