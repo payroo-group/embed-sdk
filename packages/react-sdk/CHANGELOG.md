@@ -1,5 +1,12 @@
 # @payroo-group/embed-sdk-react
 
+## 0.2.7
+
+### Patch Changes
+
+- Updated dependencies [c9f8d77]
+  - @payroo-group/embed-sdk@0.2.6
+
 ## 0.2.6
 
 ### Patch Changes

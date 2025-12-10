@@ -1,5 +1,11 @@
 # @payroo-group/embed-sdk
 
+## 0.2.6
+
+### Patch Changes
+
+- c9f8d77: feat(sdk): support leaves, expenses and super batch components
+
 ## 0.2.5
 
 ### Patch Changes
