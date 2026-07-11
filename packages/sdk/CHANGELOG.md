@@ -1,5 +1,11 @@
 # @payroo-group/embed-sdk
 
+## 0.2.7
+
+### Patch Changes
+
+- bd3ba08: feat(sdk): support payment, chart of accounts and super settings components
+
 ## 0.2.6
 
 ### Patch Changes

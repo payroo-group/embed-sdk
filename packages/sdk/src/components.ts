@@ -12,6 +12,9 @@ export enum Components {
   HOLIDAYS_SETTINGS = "holidays_settings",
   PAYSLIPS_SETTINGS = "payslips_settings",
   ATO_SETTINGS = "ato_settings",
+  PAYMENT_SETTINGS = "payment_settings",
+  CHART_OF_ACCOUNTS_SETTINGS = "accounts_settings",
+  SUPER_SETTINGS = "super",
   TEAM_CALENDAR = "team_calendar",
   EMPLOYEE_CALENDAR = "employee_calendar",
   PAYMENT_LIST = "list_payments",
@@ -105,8 +108,7 @@ export type FilePayrunOptions = {
   allowEdit?: boolean;
 };
 
-export type CreatePayrunOptions = {
-};
+export type CreatePayrunOptions = {};
 
 export type EmployeeListOptions = {
   /**
@@ -126,8 +128,7 @@ export type ViewEmployeeOptions = {
   id: string;
 };
 
-export type CreateEmployeeOptions = {
-};
+export type CreateEmployeeOptions = {};
 
 export type OnboardEmployeeOptions = {
   /**
@@ -140,7 +141,7 @@ export type ViewReportOptions = {
   /**
    * The report type to view.
    */
-  reportType: 'summary' | 'super' | 'leaves' | 'finalisations' | 'variance';
+  reportType: "summary" | "super" | "leaves" | "finalisations" | "variance";
   /**
    * Optional date range for the report.
    */
@@ -176,6 +177,27 @@ export type ATOSettingsOptions = {
   allowEdit?: boolean;
 };
 
+export type PaymentSettingsOptions = {
+  /**
+   * If true, allows editing payment settings.
+   */
+  allowEdit?: boolean;
+};
+
+export type ChartOfAccountsSettingsOptions = {
+  /**
+   * If true, allows editing chart of accounts settings.
+   */
+  allowEdit?: boolean;
+};
+
+export type SuperSettingsOptions = {
+  /**
+   * If true, allows editing super settings.
+   */
+  allowEdit?: boolean;
+};
+
 export type TeamCalendarOptions = {
   /**
    * Calendar month to show
@@ -207,10 +229,10 @@ export type TeamCalendarOptions = {
 
 export type EmployeeCalendarOptions = {
   /**
-    * Calendar year to show
-    * Format: "YYYY" (e.g., "2025").
-    * If not provided, defaults to the current year.
-    */
+   * Calendar year to show
+   * Format: "YYYY" (e.g., "2025").
+   * If not provided, defaults to the current year.
+   */
   year: string;
   /**
    * If true, allows changing the year being viewed.
@@ -271,6 +293,9 @@ export type ComponentSchemaMap = {
   [Components.HOLIDAYS_SETTINGS]: HolidaysSettingsOptions;
   [Components.PAYSLIPS_SETTINGS]: PayslipsSettingsOptions;
   [Components.ATO_SETTINGS]: ATOSettingsOptions;
+  [Components.PAYMENT_SETTINGS]: PaymentSettingsOptions;
+  [Components.CHART_OF_ACCOUNTS_SETTINGS]: ChartOfAccountsSettingsOptions;
+  [Components.SUPER_SETTINGS]: SuperSettingsOptions;
   [Components.TEAM_CALENDAR]: TeamCalendarOptions;
   [Components.EMPLOYEE_CALENDAR]: EmployeeCalendarOptions;
   [Components.TIMESHEET_LIST]: ListTimesheetsOptions;
