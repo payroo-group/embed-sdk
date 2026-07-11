@@ -1,5 +1,11 @@
 # @payroo-group/embed-sdk
 
+## 0.2.8
+
+### Patch Changes
+
+- chore: bump past npm version collision (0.2.7 was already published to npm from an unmerged local commit)
+
 ## 0.2.7
 
 ### Patch Changes
