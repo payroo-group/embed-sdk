@@ -25,6 +25,7 @@ export enum Components {
   CREATE_TIMESHEET = "create_timesheet",
   SUPER_BATCHES = "list_super_batches",
   VIEW_SUPER_BATCH = "view_super_batch",
+  CREATE_SUPER_BATCH = "create_super_batch",
   LEAVE_REQUESTS = "list_leave_requests",
   VIEW_LEAVE_REQUEST = "view_leave_request",
   CREATE_LEAVE_REQUEST = "create_leave_request",
@@ -279,6 +280,8 @@ export type ViewPaymentOptions = {
   id: string;
 };
 
+export type CreateSuperBatchOptions = {};
+
 export type ComponentSchemaMap = {
   [Components.PAYRUN_LIST]: ListPayrunsOptions;
   [Components.VIEW_PAYRUN]: ViewPayrunOptions;
@@ -303,4 +306,5 @@ export type ComponentSchemaMap = {
   [Components.TIMESHEET_REQUESTS]: ListTimesheetRequestsOptions;
   [Components.PAYMENT_LIST]: ListPaymentsOptions;
   [Components.VIEW_PAYMENT]: ViewPaymentOptions;
+  [Components.CREATE_SUPER_BATCH]: CreateSuperBatchOptions;
 };
