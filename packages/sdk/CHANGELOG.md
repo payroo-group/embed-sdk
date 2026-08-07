@@ -1,5 +1,11 @@
 # @payroo-group/embed-sdk
 
+## 0.2.9
+
+### Patch Changes
+
+- feat(sdk): support create super batch component
+
 ## 0.2.8
 
 ### Patch Changes
