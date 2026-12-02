@@ -1,5 +1,11 @@
 # @payroo-group/embed-sdk
 
+## 0.2.10
+
+### Patch Changes
+
+- df08dbb: feat(sdk): support super fund settings component
+
 ## 0.2.9
 
 ### Patch Changes
