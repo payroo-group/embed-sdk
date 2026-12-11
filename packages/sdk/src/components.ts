@@ -16,6 +16,7 @@ export enum Components {
   CHART_OF_ACCOUNTS_SETTINGS = "accounts_settings",
   SUPER_SETTINGS = "super",
   SUPER_FUND_SETTINGS = "super_fund_settings",
+  BANK_ACCOUNT_SETTINGS = "bank_account_settings",
   TEAM_CALENDAR = "team_calendar",
   EMPLOYEE_CALENDAR = "employee_calendar",
   PAYMENT_LIST = "list_payments",
@@ -207,6 +208,13 @@ export type SuperFundSettingsOptions = {
   allowEdit?: boolean;
 };
 
+export type BankAccountSettingsOptions = {
+  /**
+   * If true, allows editing bank account settings.
+   */
+  allowEdit?: boolean;
+};
+
 export type TeamCalendarOptions = {
   /**
    * Calendar month to show
@@ -308,6 +316,7 @@ export type ComponentSchemaMap = {
   [Components.CHART_OF_ACCOUNTS_SETTINGS]: ChartOfAccountsSettingsOptions;
   [Components.SUPER_SETTINGS]: SuperSettingsOptions;
   [Components.SUPER_FUND_SETTINGS]: SuperFundSettingsOptions;
+  [Components.BANK_ACCOUNT_SETTINGS]: BankAccountSettingsOptions;
   [Components.TEAM_CALENDAR]: TeamCalendarOptions;
   [Components.EMPLOYEE_CALENDAR]: EmployeeCalendarOptions;
   [Components.TIMESHEET_LIST]: ListTimesheetsOptions;
