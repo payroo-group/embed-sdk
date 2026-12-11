@@ -1,5 +1,11 @@
 # @payroo-group/embed-sdk
 
+## 0.2.11
+
+### Patch Changes
+
+- 97775b7: feat(sdk): support bank account settings component
+
 ## 0.2.10
 
 ### Patch Changes

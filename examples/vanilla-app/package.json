@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@payroo-group/embed-sdk": "^0.2.10"
+    "@payroo-group/embed-sdk": "^0.2.11"
   },
   "devDependencies": {
     "typescript": "^5",
